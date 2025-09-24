@@ -1,0 +1,108 @@
+books:
+  - title: "Der Herr der Ringe"
+    author: "J.R.R. Tolkien"
+    isbn: "978-3-551-55400-5"
+    available: true
+
+  - title: "Der Hobbit"
+    author: "J.R.R. Tolkien"
+    isbn: "978-3-551-55483-7"
+    available: false
+
+  - title: "1984"
+    author: "George Orwell"
+    isbn: "978-0-452-28423-4"
+    available: true
+
+  - title: "Animal Farm"
+    author: "George Orwell"
+    isbn: "978-0-452-28424-1"
+    available: true
+
+  - title: "Fahrenheit 451"
+    author: "Ray Bradbury"
+    isbn: "978-0-7432-4722-1"
+    available: false
+
+  - title: "Brave New World"
+    author: "Aldous Huxley"
+    isbn: "978-0-06-085052-4"
+    available: true
+
+  - title: "Harry Potter und der Stein der Weisen"
+    author: "J.K. Rowling"
+    isbn: "978-3-551-35401-0"
+    available: true
+
+  - title: "Harry Potter und die Kammer des Schreckens"
+    author: "J.K. Rowling"
+    isbn: "978-3-551-35402-7"
+    available: true
+
+  - title: "Harry Potter und der Gefangene von Askaban"
+    author: "J.K. Rowling"
+    isbn: "978-3-551-35403-4"
+    available: false
+
+  - title: "Die Tribute von Panem – Tödliche Spiele"
+    author: "Suzanne Collins"
+    isbn: "978-3-8414-2013-1"
+    available: true
+
+  - title: "Die Tribute von Panem – Gefährliche Liebe"
+    author: "Suzanne Collins"
+    isbn: "978-3-8414-2014-8"
+    available: true
+
+  - title: "Die Tribute von Panem – Flammender Zorn"
+    author: "Suzanne Collins"
+    isbn: "978-3-8414-2015-5"
+    available: false
+
+  - title: "Die Verwandlung"
+    author: "Franz Kafka"
+    isbn: "978-3-596-51227-7"
+    available: true
+
+  - title: "Der Steppenwolf"
+    author: "Hermann Hesse"
+    isbn: "978-3-518-37107-4"
+    available: true
+
+  - title: "Momo"
+    author: "Michael Ende"
+    isbn: "978-3-522-20001-0"
+    available: true
+
+users:
+  - name: "Alice"
+    user_type: "admin"
+    borrowed_books: ["978-0-7432-4722-1", "978-3-551-35403-4"]
+
+  - name: "Bob"
+    user_type: "standard"
+    borrowed_books: []
+
+  - name: "Clara"
+    user_type: "standard"
+    borrowed_books: ["978-0-452-28423-4"]
+
+  - name: "David"
+    user_type: "standard"
+    borrowed_books: ["978-3-8414-2015-5"]
+
+  - name: "Eva"
+    user_type: "standard"
+    borrowed_books: ["978-3-551-35401-0", "978-3-551-35402-7"]
+
+  - name: "Frank"
+    user_type: "standard"
+    borrowed_books: []
+
+  - name: "Gina"
+    user_type: "standard"
+    borrowed_books: ["978-3-596-51227-7"]
+
+  - name: "Henry"
+    user_type: "standard"
+    borrowed_books: []

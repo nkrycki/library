@@ -1,0 +1,27 @@
+
+services:
+  db:
+    image: postgres:13
+    restart: always
+    environment:
+      POSTGRES_DB: librarydb
+      POSTGRES_USER: libraryuser
+      POSTGRES_PASSWORD: mypassword
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      
+  app:
+    build: .
+    depends_on:
+      - db
+    environment:
+      LIB_DB: librarydb
+      LIB_DB_USER: libraryuser
+      LIB_DB_PASS: mypassword
+      LIB_DB_HOST: db
+      LIB_DB_PORT: 5432
+    command: python database.py
+
+
+volumes:
+  postgres_data:
