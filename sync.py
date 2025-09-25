@@ -72,4 +72,4 @@ class LibrarySync:
 
         self.cur.execute("DELETE FROM books WHERE isbn = %s;", (isbn,))      # löscht das buch aus der db-tabelle
         self.conn.commit()                                                   # bestätigt und speichert die Löschung
-
+        
